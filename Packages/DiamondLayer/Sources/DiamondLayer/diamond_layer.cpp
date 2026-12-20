@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: BSD-2-Clause
-// Copyright (c) 2026 haruki-inoue-314
+// Copyright (c) 2026 Haruki Inoue
 // Copyright (c) 2021 MapLibre contributors
 // louwers/maplibre-native-plugin-template の square レイヤーと、maplibre-native の ngon-layer を下敷きにしている。
 // ライセンスの全文はリポジトリ直下の LICENSE を参照。
