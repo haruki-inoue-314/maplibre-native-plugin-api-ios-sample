@@ -2,6 +2,9 @@
 
 MapLibre Native の C plugin API で、自作のスタイルレイヤー型 `com.example.diamond` を UIKit アプリに表示するサンプルです。Qiita のアドベントカレンダー記事「MapLibre Native の Plugin API について」の題材として、記事から参照されます。
 
+- 記事の下書き: https://github.com/haruki-inoue-314/advent-calendar-2026/blob/haruki-inoue-314/maplibre-advent-2026/public/maplibre-native-plugin-api.md （private。PR: https://github.com/haruki-inoue-314/advent-calendar-2026/pull/4 ）
+- 記事の作業工程と資料は、記事リポジトリの `notes/`（`workflow.md` など）にある
+
 ## 構成
 
 | パス | 内容 |

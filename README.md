@@ -6,6 +6,13 @@ MapLibre Native の C plugin API で、自作のスタイルレイヤー型 `com
 | --- | --- | --- |
 | ![起動直後](docs/images/sample-initial.png) | ![選択中](docs/images/sample-selected.png) | ![色の入れ替え後](docs/images/sample-shuffled.png) |
 
+## 関連する記事
+
+- Qiita の記事「MapLibre Native の Plugin API について」（**未公開**。下書き中）
+  - 下書き: https://github.com/haruki-inoue-314/advent-calendar-2026/blob/haruki-inoue-314/maplibre-advent-2026/public/maplibre-native-plugin-api.md （private）
+  - PR: https://github.com/haruki-inoue-314/advent-calendar-2026/pull/4 （private）
+  - 公開したら、ここを Qiita の記事の URL に差し替える
+
 ## できること
 
 - 駅ごとに、プラグインが描くひし形（ダイヤ）を表示する
