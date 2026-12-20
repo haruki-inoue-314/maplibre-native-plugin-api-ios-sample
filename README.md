@@ -54,6 +54,12 @@ Packages/
 - MapLibre iOS 7.1.0 には `MLNPluginTypeStyleLayer` が無いので、プラグインのレイヤーはスタイル JSON に書いています。
 - plugin API は experimental で、安定性の保証はありません。
 
+## ライセンス
+
+[BSD 2-Clause License](LICENSE)。MapLibre Native と同じライセンスです。
+
+MapLibre 由来のコード（`plugin_api.h` と、`diamond_layer.cpp` の下敷きにした部分）の著作権表示「Copyright (c) 2021 MapLibre contributors」も、`LICENSE` に併記しています。
+
 ## サードパーティのコードと出典
 
 - `Packages/MapLibreWithPlugins/Sources/MapLibrePluginApi/include/mln/plugin/plugin_api.h`

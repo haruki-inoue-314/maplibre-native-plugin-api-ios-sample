@@ -1,3 +1,9 @@
+// SPDX-License-Identifier: BSD-2-Clause
+// Copyright (c) 2026 haruki-inoue-314
+// Copyright (c) 2021 MapLibre contributors
+// louwers/maplibre-native-plugin-template の square レイヤーと、maplibre-native の ngon-layer を下敷きにしている。
+// ライセンスの全文はリポジトリ直下の LICENSE を参照。
+//
 // com.example.diamond: 点フィーチャーごとに、画面に正対したひし形を描くレイヤー型。
 //
 //   {"id": "stations", "type": "com.example.diamond", "source": "stations",
