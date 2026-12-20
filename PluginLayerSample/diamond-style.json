@@ -1,0 +1,52 @@
+{
+  "version": 8,
+  "name": "Diamond Sample",
+  "glyphs": "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
+  "sources": {
+    "openmaptiles": {
+      "type": "vector",
+      "url": "https://tiles.openfreemap.org/planet"
+    },
+    "stations": {
+      "type": "geojson",
+      "data": { "type": "FeatureCollection", "features": [] }
+    }
+  },
+  "layers": [
+    { "id": "background", "type": "background",
+      "paint": { "background-color": "#f2efe9" } },
+    { "id": "park", "type": "fill", "source": "openmaptiles", "source-layer": "park",
+      "paint": { "fill-color": "#d8e8c8" } },
+    { "id": "water", "type": "fill", "source": "openmaptiles", "source-layer": "water",
+      "paint": { "fill-color": "#a8cbe8" } },
+    { "id": "road", "type": "line", "source": "openmaptiles", "source-layer": "transportation",
+      "filter": ["!=", ["get", "class"], "rail"],
+      "paint": {
+        "line-color": "#ffffff",
+        "line-width": ["interpolate", ["linear"], ["zoom"], 10, 0.5, 16, 6]
+      } },
+    { "id": "rail", "type": "line", "source": "openmaptiles", "source-layer": "transportation",
+      "filter": ["==", ["get", "class"], "rail"],
+      "paint": { "line-color": "#9a9a9a", "line-width": 1.2, "line-dasharray": [3, 2] } },
+
+    { "id": "stations-diamond",
+      "type": "com.example.diamond",
+      "source": "stations",
+      "paint": {
+        "diamond-color": ["get", "color"],
+        "diamond-size": ["case", ["boolean", ["feature-state", "selected"], false], 44, 26],
+        "diamond-size-transition": { "duration": 300, "delay": 0 },
+        "diamond-pulse": 0.2
+      } },
+
+    { "id": "stations-label", "type": "symbol", "source": "stations",
+      "layout": {
+        "text-field": ["get", "name"],
+        "text-font": ["Noto Sans Regular"],
+        "text-size": 13,
+        "text-offset": [0, 1.6],
+        "text-anchor": "top"
+      },
+      "paint": { "text-color": "#222222", "text-halo-color": "#ffffff", "text-halo-width": 1.5 } }
+  ]
+}
