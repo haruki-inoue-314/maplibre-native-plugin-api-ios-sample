@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: BSD-2-Clause
 // Copyright (c) 2026 Haruki Inoue
 // Copyright (c) 2021 MapLibre contributors
+// Copyright (c) 2018-2021 MapTiler.com
+// Copyright (c) 2014-2020 Mapbox
 // louwers/maplibre-native-plugin-template の square レイヤーと、maplibre-native の ngon-layer を下敷きにしている。
 // ライセンスの全文はリポジトリ直下の LICENSE を参照。
 //
@@ -25,6 +27,7 @@
 #include <cstdint>
 #include <cstring>
 #include <limits>
+#include <memory>
 #include <new>
 #include <string_view>
 #include <vector>
@@ -87,14 +90,16 @@ void startSegment(Layout& layout) {
     layout.segments.push_back(segment);
 }
 
-mln_plugin_status createLayout(const mln_plugin_layout_context_v1* context, void** instance) {
+mln_plugin_status createLayout(const mln_plugin_layout_context_v1* context, void** instance) try {
     if (!context || context->struct_size < sizeof(*context) || !instance) return MLN_PLUGIN_STATUS_INVALID_ARGUMENT;
-    auto* layout = new (std::nothrow) Layout();
+    auto layout = std::unique_ptr<Layout>(new (std::nothrow) Layout());
     if (!layout) return MLN_PLUGIN_STATUS_CALLBACK_ERROR;
     layout->extent = context->extent;
     startSegment(*layout);
-    *instance = layout;
+    *instance = layout.release(); // ここから先の所有権はホストに移る（destroy_layout で解放する）
     return MLN_PLUGIN_STATUS_OK;
+} catch (...) {
+    return MLN_PLUGIN_STATUS_CALLBACK_ERROR;
 }
 
 mln_plugin_status layoutFeature(void* instance, const mln_plugin_feature_v1* feature) try {

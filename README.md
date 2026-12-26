@@ -8,10 +8,7 @@ MapLibre Native の C plugin API で、自作のスタイルレイヤー型 `com
 
 ## 関連する記事
 
-- Qiita の記事「MapLibre Native の Plugin API について」（**未公開**。下書き中）
-  - 下書き: https://github.com/haruki-inoue-314/advent-calendar-2026/blob/haruki-inoue-314/maplibre-advent-2026/public/maplibre-native-plugin-api.md （private）
-  - PR: https://github.com/haruki-inoue-314/advent-calendar-2026/pull/4 （private）
-  - 公開したら、ここを Qiita の記事の URL に差し替える
+- Qiita の記事「MapLibre Native の Plugin API について」（準備中。公開したらリンクを追加します）
 
 ## できること
 
@@ -27,8 +24,8 @@ MapLibre Native の C plugin API で、自作のスタイルレイヤー型 `com
 
 | 項目 | バージョン |
 | --- | --- |
-| Xcode | 26.6 で確認。Xcode 27 は未確認 |
-| iOS | 15.5 以上。iOS 26.5 Simulator で確認 |
+| Xcode | 26.6 で確認。27.3 ではビルドと起動時の表示のみ確認 |
+| iOS | 15.5 以上。iOS 26.5 Simulator で確認。iOS 27.3 Simulator では起動時の表示のみ確認。実機は未確認 |
 | MapLibre iOS | 7.1.0（plugin API 入りの `MapLibre.dynamic.plugins.xcframework`） |
 
 ## 実行方法
@@ -65,7 +62,7 @@ Packages/
 
 [BSD 2-Clause License](LICENSE)。MapLibre Native と同じライセンスです。
 
-MapLibre 由来のコード（`plugin_api.h` と、`diamond_layer.cpp` の下敷きにした部分）の著作権表示「Copyright (c) 2021 MapLibre contributors」も、`LICENSE` に併記しています。
+MapLibre 由来のコード（`plugin_api.h` と、`diamond_layer.cpp` の下敷きにした部分）の著作権表示（MapLibre contributors、MapTiler.com、Mapbox）も、`LICENSE` に併記しています。
 
 ## サードパーティのコードと出典
 

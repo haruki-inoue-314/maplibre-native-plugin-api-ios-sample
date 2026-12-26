@@ -24,10 +24,11 @@ MapLibre Native の C plugin API で、自作のスタイルレイヤー型 `com
   - タップ判定: 新宿の中心と (+10pt, 0) は当たり、(+10pt, +10pt) と (+80pt, 0) は外れ
   - feature-state による拡大、色の入れ替え
 - 実機向けビルド（署名なし）と、Swift 6 言語モードでのビルドが通る
+- Xcode 27.3 でのビルドと、iOS 27.3 Simulator での起動時の表示（ひし形とベース地図）を確認した（2026-12-26）
 - **未検証**
   - 実機での実行
   - 地図を傾けたとき・ズームしたときの見た目
-  - Xcode 27
+  - Xcode 27 / iOS 27 でのタップ判定、feature-state、色の入れ替え
 - 対応しているのは Metal だけ（`backend_mask = MLN_PLUGIN_BACKEND_METAL`）。Android や OpenGL / Vulkan では動かない
 
 ## 守ること（変えると壊れるもの）
