@@ -1,7 +1,8 @@
 # CLAUDE.md
 
-MapLibre Native の C plugin API で、自作のスタイルレイヤー型 `com.example.diamond` を UIKit アプリに表示するサンプルです。Qiita のアドベントカレンダー記事「MapLibre Native の Plugin API について」の題材として、記事から参照されます。
+MapLibre Native の C plugin API で、自作のスタイルレイヤー型 `com.example.diamond` を UIKit アプリに表示するサンプルです。Qiita のアドベントカレンダー記事「MapLibre iOS で Plugin API を試す」の題材として、記事から参照されます。
 
+- 公開した記事: https://qiita.com/kyotonagoya/items/152ac4d6a393b06ef54f
 - 記事の下書き: https://github.com/haruki-inoue-314/advent-calendar-2026/blob/haruki-inoue-314/maplibre-advent-2026/public/maplibre-native-plugin-api.md （private。PR: https://github.com/haruki-inoue-314/advent-calendar-2026/pull/4 ）
 - 記事の作業工程と資料は、記事リポジトリの `notes/`（`workflow.md` など）にある
 
