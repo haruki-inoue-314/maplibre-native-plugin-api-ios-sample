@@ -8,7 +8,7 @@ MapLibre Native の C plugin API で、自作のスタイルレイヤー型 `com
 
 ## 関連する記事
 
-- Qiita の記事「MapLibre Native の Plugin API について」（準備中。公開したらリンクを追加します）
+- Qiita の記事「[MapLibre iOS で Plugin API を試す](https://qiita.com/kyotonagoya/items/152ac4d6a393b06ef54f)」
 
 ## できること
 
